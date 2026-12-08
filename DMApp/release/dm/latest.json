@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301460,
-  "versionName": "3.0.460",
-  "sizeBytes": 410927052,
-  "md5": "dadc348c1a3dc39c1bb5d1625f2c2ecd",
-  "sha256": "cca16847ce05e48c6b82bfac5943959c7e1b118c291334be23012acc56df27f8",
+  "versionCode": 301464,
+  "versionName": "3.0.464",
+  "sizeBytes": 411049932,
+  "md5": "0634990f27614362166891f840e89ebd",
+  "sha256": "61aac552be0fbee097d3cc917f2ec4c45af0be8c81294095386de9361125a594",
   "force": false,
-  "releaseNotes": "修复启动车况查询挤占控制队列导致连接中断的问题。\n修复 DiLink 冷启动回调提前超时及进入桌面后连接失效的问题。\n减少重复连接校验，保持原有无障碍恢复时限。",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.460-301460/DMApp-3.0.460-301460.apk"
+  "releaseNotes": "修复任务上下文未回收阻断录制、投屏和无障碍调度；恢复车控SDK已验证的排队计时顺序。\n修复远程摄像头连续切换（包括右视角）超时；停止先关闭RTP并及时归还带宽。\n本地手机录制和回放通过；正式包已通过车机远程命令及六次实际视频解码、停止释放验证。",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.464-301464/DMApp-3.0.464-301464.apk"
 }
