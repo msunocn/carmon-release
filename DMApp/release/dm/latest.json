@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301464,
-  "versionName": "3.0.464",
-  "sizeBytes": 411049932,
-  "md5": "0634990f27614362166891f840e89ebd",
-  "sha256": "61aac552be0fbee097d3cc917f2ec4c45af0be8c81294095386de9361125a594",
+  "versionCode": 301468,
+  "versionName": "3.0.468",
+  "sizeBytes": 411160524,
+  "md5": "55c692534487aec791b46fc2193a7fef",
+  "sha256": "85c2631f5c8cbc3cc414c07ccf09845b1b5f04addc8ea2a5a6c038ba02ab650e",
   "force": false,
-  "releaseNotes": "修复任务上下文未回收阻断录制、投屏和无障碍调度；恢复车控SDK已验证的排队计时顺序。\n修复远程摄像头连续切换（包括右视角）超时；停止先关闭RTP并及时归还带宽。\n本地手机录制和回放通过；正式包已通过车机远程命令及六次实际视频解码、停止释放验证。",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.464-301464/DMApp-3.0.464-301464.apk"
+  "releaseNotes": "# 迪友桌面 3.0.468\n\n- 修复视频启动时 SDK 注册等待媒体回调、摄像头反向请求排在同一业务队列后的依赖阻塞。\n- 远程摄像头借用、释放使用独立且有界的工作队列；单向注册完成组包后释放其输入槽位，注册异常仅清理自己的请求，避免误清除摄像头回复。\n- 保留摄像头繁忙时的有界借用、真实停止释放，以及普通配置同步不覆盖当前有效远程凭据的修复。\n- 车况、远程调试、行车录像、熄火哨兵的权限、原始截止时间、录像清晰度和录制策略保持原样。按操作分别限额记录视频 RPC 阶段，常规注册不会耗尽摄像头诊断日志额度。\n正式同包实车冷启动右视角、新查看会话与列表、360、回放，以及实际停止释放、同一 WSS 车况和 UID2000 远程命令均已通过。",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.468-301468/DMApp-3.0.468-301468.apk"
 }
