@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301471,
-  "versionName": "3.0.471",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.471-301471/DMApp-3.0.471-301471.apk",
-  "sizeBytes": 106108027,
-  "md5": "22670468a233bc1dfe423367fbaa39eb",
-  "sha256": "2800d432a1b5201c3311a914df14f1288f72d3bff080a36836a99fdd4fea9af4",
+  "versionCode": 301472,
+  "versionName": "3.0.472",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.472-301472/DMApp-3.0.472-301472.apk",
+  "sizeBytes": 106116219,
+  "md5": "c9d101c6e7f517342d0caba2d81d2c8f",
+  "sha256": "1381ea800afeb93dcaca773b3d803ffbe8da896b76f868aaa8127ade491e70cc",
   "force": false,
-  "releaseNotes": "# 迪友桌面 3.0.471\n\n- 原生库与 DEX 使用 APK 标准无损压缩，下载包从约 179.5 MiB 缩小到约 101.2 MiB，减少约 44%。保留全部功能、模型和视频清晰度。\n- 原生库由系统在安装时一次展开，运行时直接映射读取；AI 文件继续使用原有的直接映射格式。\n- 补齐 d_service 对系统解压后原生库的加载与进程识别，兼容原有直接映射格式。\n\n本地手机验证覆盖 20 个安装后原生库的完整哈希、5 个 AI 文件映射、双摄模拟五向预览与 25 FPS 录制、暂停恢复、回放、桌面数据和断线重连。手机模拟并非原厂车机摄像头验收，本次由用户手动安装车机验证。下载包缩小，安装后占用不会按相同比例下降。"
+  "releaseNotes": "# 迪友桌面 3.0.472\n\n- 推送、拉取和 RPC 请求积压达到上限时，优先保留新消息，淘汰最早的未执行项并释放资源。执行中的指令、分片传输和协议回复保留。\n- 修复健康状态更新可能挤掉 RPC 回复，以及大于 24KB 的分片回复被误判失败导致断连的问题。\n- 正式 APK 延续原生库和 DEX 的标准无损压缩，保留全部功能、模型和视频清晰度，AI 直接映射格式不变。\n\n小米 10 专项验证覆盖真实 socket 拥塞、50KB 请求和回复、车况刷新与断线重连、双摄模拟五向录制、暂停恢复及视频回放。6 秒录制 150 帧，重连约 0.6 秒。手机模拟不代表原厂车机摄像头或真实投屏验收；实车由用户手动安装验证。"
 }
