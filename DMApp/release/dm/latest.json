@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301470,
-  "versionName": "3.0.470",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.470-301470/DMApp-3.0.470-301470.apk",
-  "sizeBytes": 188241019,
-  "md5": "6edf57d51db8228af73ffe36cc989137",
-  "sha256": "2f3889f14dd92bf23d3ee4e709bca345aed6e16b363edc5e37725bf6b44aa2f1",
+  "versionCode": 301471,
+  "versionName": "3.0.471",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.471-301471/DMApp-3.0.471-301471.apk",
+  "sizeBytes": 106108027,
+  "md5": "22670468a233bc1dfe423367fbaa39eb",
+  "sha256": "2800d432a1b5201c3311a914df14f1288f72d3bff080a36836a99fdd4fea9af4",
   "force": false,
-  "releaseNotes": "# 迪友桌面 3.0.470\n\n- 修复行车记录仪显示“后台暂未连接”、无法读取配置的问题：遗漏的私有读取连接请求改走 socket。\n- DM 自有业务和通知统一走 socket，移除记录仪旧 Binder 业务兼容入口。Android 和原厂系统接口、验签建连及 Surface／文件描述符交付继续使用平台接口。\n- 根据实车确认的 ARM64 运行环境，仅发布 arm64-v8a，去除 ARM32、x86、x86_64 库；保留投屏 SDK、全部哨兵模型、视频清晰度和硬件编码能力。APK 体积减少约 54%。\n\n本地回归及最终候选在小米 10 上的配置、存储、目录、双摄预览、真实编码、暂停／恢复、视频生成和回放通过。实际编码 6 秒增加 150 帧；桌面车况订阅稳定性及断线重连单独验证。手机双摄模拟五向输入，不等同于原厂车机摄像头或实车验收。本次公开发布由用户手动安装车机验证。"
+  "releaseNotes": "# 迪友桌面 3.0.471\n\n- 原生库与 DEX 使用 APK 标准无损压缩，下载包从约 179.5 MiB 缩小到约 101.2 MiB，减少约 44%。保留全部功能、模型和视频清晰度。\n- 原生库由系统在安装时一次展开，运行时直接映射读取；AI 文件继续使用原有的直接映射格式。\n- 补齐 d_service 对系统解压后原生库的加载与进程识别，兼容原有直接映射格式。\n\n本地手机验证覆盖 20 个安装后原生库的完整哈希、5 个 AI 文件映射、双摄模拟五向预览与 25 FPS 录制、暂停恢复、回放、桌面数据和断线重连。手机模拟并非原厂车机摄像头验收，本次由用户手动安装车机验证。下载包缩小，安装后占用不会按相同比例下降。"
 }
