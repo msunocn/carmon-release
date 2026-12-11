@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301479,
-  "versionName": "3.0.479",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.479-301479/DMApp-3.0.479-301479.apk",
+  "versionCode": 301480,
+  "versionName": "3.0.480",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.480-301480/DMApp-3.0.480-301480.apk",
   "sizeBytes": 130852281,
-  "md5": "e9c28b95eb844dfcff586e99828d2ad8",
-  "sha256": "e29bf38f7fa19b8fdb8068aeb603e451607741e5cf9217edb8b19e4f3cbc0439",
+  "md5": "42a3b6cb6968a4cc93b4679c0e347a8e",
+  "sha256": "9be9ddaa712555cda9869d7f554e8290422809cef0aeb9a8cfddcc28d778601a",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.479\n\n- 升级检查和下载直连 MinIO，支持断点续传、不同应用并发下载，以及校验通过后直接复用本地安装包。\n- H5 和小程序的监控页提供「实时」「哨兵」「记录仪」三个入口。记录仪按页读取录像，可查看和播放已完成的片段。\n- 调整无障碍恢复、后台连接和桌面重建流程。电机和发动机转速保留在原卡片位置，数值和 `rpm` 单位分开显示。"
+  "releaseNotes": "# DMApp 3.0.480\n\n- 修复实时监控、哨兵回放和行车记录仪回放共用的视频启动异常。\n- 增加对 Java 与原生视频启动接口签名的一致性检查，覆盖实时、录像文件和只读文件描述符。"
 }
