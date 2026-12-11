@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301480,
-  "versionName": "3.0.480",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.480-301480/DMApp-3.0.480-301480.apk",
+  "versionCode": 301481,
+  "versionName": "3.0.481",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.481-301481/DMApp-3.0.481-301481.apk",
   "sizeBytes": 130852281,
-  "md5": "42a3b6cb6968a4cc93b4679c0e347a8e",
-  "sha256": "9be9ddaa712555cda9869d7f554e8290422809cef0aeb9a8cfddcc28d778601a",
+  "md5": "7d17557f488606014e6d1a70cab084e0",
+  "sha256": "dacb8958ba2120f164d9d7460f02971995a2bddbe9319f95021fc41e22bfdb60",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.480\n\n- 修复实时监控、哨兵回放和行车记录仪回放共用的视频启动异常。\n- 增加对 Java 与原生视频启动接口签名的一致性检查，覆盖实时、录像文件和只读文件描述符。"
+  "releaseNotes": "# DMApp 3.0.481\n\n- 熄火哨兵独占 360 摄像头时，向原厂请求录制配置的帧率。诊断增加实际收到的 360 帧率。\n- 修复远程哨兵回放封面请求带录制类型时被拒绝的问题。\n- 修复上传诊断日志时遍历目录触发的 JNI 引用释放警告。"
 }
