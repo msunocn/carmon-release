@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301483,
-  "versionName": "3.0.483",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.483-301483/DMApp-3.0.483-301483.apk",
-  "sizeBytes": 130864569,
-  "md5": "a2407d26e8f968a038253e94eca59806",
-  "sha256": "2edc241a85a2650be2b81f775ae7e50775ae23c2b98278a1f52735ecc4598b28",
+  "versionCode": 301484,
+  "versionName": "3.0.484",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.484-301484/DMApp-3.0.484-301484.apk",
+  "sizeBytes": 130868665,
+  "md5": "4f7ff4e932fe9ff26d5f86d7da82f760",
+  "sha256": "ae624a6e66e494b7e02d50a655e0ed4cfb48453749bb78cb8b2475875a480625",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.483\n\n- 骁龙 665 车机的熄火哨兵封盘分析使用硬件顺序解码，运动检测和模型共用同一张源帧。封面过渡、时间戳边界及不适配的视频沿用原有取帧方式。\n- 哨兵回放目录按已完成录像更新。新增录像和封面更新只处理对应文件，已知录像删除后直接发布目录。冷启动、外部文件变动或目录不完整时，继续做完整校对。"
+  "releaseNotes": "# DMApp 3.0.484\n\n- 行驶中画中画的 Surface 短暂离开时，最多保留原虚拟显示器 15 秒。重新挂载时复用显示器和投放任务。主动关闭、显示器失效或等待超时后正常清理。\n- 桌面和会员日常显示复用 SQLite 已提交的绑定与权益，后台重连时无需重新读取 VIN。登录和主动同步仍确认当前车辆，已确认的身份变更或授权失效会撤销旧状态。\n- 同一启动周期内，后台重连继续更新车况和就绪状态，地图初始化只执行一次。过期的 Binder 回调不会清理后续连接。\n- 默认网络变化时保留健康的 WSS 会话。已落盘且内容一致的远程配置跳过重复写入。"
 }
