@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301482,
-  "versionName": "3.0.482",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.482-301482/DMApp-3.0.482-301482.apk",
-  "sizeBytes": 130852281,
-  "md5": "60f426dd3047b8292a2d8b6c3d799564",
-  "sha256": "4b667b0238fb368382cd69b5c3e9af7fb67c6d539606bf24b4155dbe569ce024",
+  "versionCode": 301483,
+  "versionName": "3.0.483",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.483-301483/DMApp-3.0.483-301483.apk",
+  "sizeBytes": 130864569,
+  "md5": "a2407d26e8f968a038253e94eca59806",
+  "sha256": "2edc241a85a2650be2b81f775ae7e50775ae23c2b98278a1f52735ecc4598b28",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.482\n\n- 修复录像目录刷新后，已封盘录像标记为待验证时无法读取哨兵回放封面的情况。显示封面时只校验对应录像，继续按需读取。\n- 保留哨兵向原厂 360 请求配置帧率和诊断日志 JNI 修复。"
+  "releaseNotes": "# DMApp 3.0.483\n\n- 骁龙 665 车机的熄火哨兵封盘分析使用硬件顺序解码，运动检测和模型共用同一张源帧。封面过渡、时间戳边界及不适配的视频沿用原有取帧方式。\n- 哨兵回放目录按已完成录像更新。新增录像和封面更新只处理对应文件，已知录像删除后直接发布目录。冷启动、外部文件变动或目录不完整时，继续做完整校对。"
 }
