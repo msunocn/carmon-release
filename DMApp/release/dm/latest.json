@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301486,
-  "versionName": "3.0.486",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.486-301486/DMApp-3.0.486-301486.apk",
-  "sizeBytes": 130868665,
-  "md5": "3c880d609285a98e210c3bb689ee2f3a",
-  "sha256": "f1187a19307cb475f115a724096a18cd782a1173c1dc6224f12c35431513cc0b",
+  "versionCode": 301487,
+  "versionName": "3.0.487",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.487-301487/DMApp-3.0.487-301487.apk",
+  "sizeBytes": 130893241,
+  "md5": "529e0f586f3287c344ef37b7a275902b",
+  "sha256": "3843c0904bd5d34bd5094851319ad083412ef7a7d82dc5daf387c472321671ef",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.486\n\n- 桌面配置由后台线程直接预热，内存命中时合并重复加锁。桌面设置使用独立的数据库变更序号，录像和日志写入不会触发整批配置重读。\n- 桌面车况只补读缺失字段，减少已经返回的车况请求。启动、主题和无障碍回调减少重复初始化和解码。\n- 记录仪在预览页按需查询状态，进入回放、列表或照片页时停止预览轮询。\n- 手机投屏设置合并连续的屏幕刷新，屏幕列表内容相同时复用选项控件。修复 Android 模拟器的音频路由设置初始化。"
+  "releaseNotes": "# DMApp 3.0.487\n\n- 五向行车记录仪减少合成时的重复等待和水印上传，保留原有清晰度、画面布局和录像档位。\n- 熄火哨兵加强暗光和模糊画面中的移动目标检测，过滤反复摆动的树叶、水面反光和大范围亮度变化。\n- 远程回放新增行车记录仪封面。哨兵与记录仪先显示录像列表，再按需读取小图，减少重复解码和流量。\n- 修复部分 Android 10 设备无法读取正常录像文件、导致封面或回放打不开的问题。"
 }
