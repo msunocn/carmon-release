@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301484,
-  "versionName": "3.0.484",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.484-301484/DMApp-3.0.484-301484.apk",
+  "versionCode": 301485,
+  "versionName": "3.0.485",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.485-301485/DMApp-3.0.485-301485.apk",
   "sizeBytes": 130868665,
-  "md5": "4f7ff4e932fe9ff26d5f86d7da82f760",
-  "sha256": "ae624a6e66e494b7e02d50a655e0ed4cfb48453749bb78cb8b2475875a480625",
+  "md5": "eaf187e295d667701ecd714e5fa78bd2",
+  "sha256": "5fb053e0b1d93c31760809e9835e44ab8e5255bea2168fc1e2ff1219e1e67f5d",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.484\n\n- 行驶中画中画的 Surface 短暂离开时，最多保留原虚拟显示器 15 秒。重新挂载时复用显示器和投放任务。主动关闭、显示器失效或等待超时后正常清理。\n- 桌面和会员日常显示复用 SQLite 已提交的绑定与权益，后台重连时无需重新读取 VIN。登录和主动同步仍确认当前车辆，已确认的身份变更或授权失效会撤销旧状态。\n- 同一启动周期内，后台重连继续更新车况和就绪状态，地图初始化只执行一次。过期的 Binder 回调不会清理后续连接。\n- 默认网络变化时保留健康的 WSS 会话。已落盘且内容一致的远程配置跳过重复写入。"
+  "releaseNotes": "# DMApp 3.0.485\n\n- 五向录制期间按预览绘制开销调度预览，优先保留后续录像的提交时间。切换视角仍立即更新。\n- 原生编码器提前返回暂无输出时，短暂退避后再查询。录像档位、分辨率、码率和目标帧率沿用现有配置。\n- 桌面和后台重连共用本地 SQLite 绑定快照。首次成组读取并缓存，之后仅在对应记录的版本变化时重新读取。临时读不到时保持当前主题和画中画，明确退出登录、撤权或更换车辆时按原规则处理。\n- 后台重连在工作线程读取迁移状态。过期的重连任务不会继续发起服务重启。"
 }
