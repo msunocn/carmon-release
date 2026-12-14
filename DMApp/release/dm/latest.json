@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301487,
-  "versionName": "3.0.487",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.487-301487/DMApp-3.0.487-301487.apk",
+  "versionCode": 301488,
+  "versionName": "3.0.488",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.488-301488/DMApp-3.0.488-301488.apk",
   "sizeBytes": 130893241,
-  "md5": "529e0f586f3287c344ef37b7a275902b",
-  "sha256": "3843c0904bd5d34bd5094851319ad083412ef7a7d82dc5daf387c472321671ef",
+  "md5": "06475ce6b103ea711084d96bd43ac0c9",
+  "sha256": "35f039cc044b17e7ec0c4a9300bb58b79ea7f85ffcd7ecd70bed1d79cf30dc68",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.487\n\n- 五向行车记录仪减少合成时的重复等待和水印上传，保留原有清晰度、画面布局和录像档位。\n- 熄火哨兵加强暗光和模糊画面中的移动目标检测，过滤反复摆动的树叶、水面反光和大范围亮度变化。\n- 远程回放新增行车记录仪封面。哨兵与记录仪先显示录像列表，再按需读取小图，减少重复解码和流量。\n- 修复部分 Android 10 设备无法读取正常录像文件、导致封面或回放打不开的问题。"
+  "releaseNotes": "# DMApp 3.0.488\n\n- 修复五向行车录像中主摄与 360 画面错时到达时，主摄容易重复或跳过画面的问题。\n- 按实际画面到达时间记录播放间隔，减少回放时忽快忽慢的情况。一路摄像头变慢时，另一路仍可继续录制。\n- 保留原有清晰度、码率、五向布局和水印。"
 }
