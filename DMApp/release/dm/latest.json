@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301490,
-  "versionName": "3.0.490",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.490-301490/DMApp-3.0.490-301490.apk",
-  "sizeBytes": 130839993,
-  "md5": "818613d89abd06e919afe758652c2dba",
-  "sha256": "a2764a518b3eb67a79a631133f19ddaa6481bd02154e93f424fba0096c78ce07",
+  "versionCode": 301492,
+  "versionName": "3.0.492",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.492-301492/DMApp-3.0.492-301492.apk",
+  "sizeBytes": 130844089,
+  "md5": "e8d1d24980a5c9077f95e9e6d27ec516",
+  "sha256": "711ced6c5e4536759404f58ccad311a5a29783ad98030c2754312fd5445db95b",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.490\n\n- 优化五向行车录像。主摄与环视供帧较慢、到达时间错开时，按实测节奏配对，减少重复编码和回放卡顿。\n- 渲染线程短时繁忙后，更快提交下一组已到达的画面。单路画面停更时，另一路仍可继续录制。\n- 保留原有分辨率、码率、五向布局和水印。"
+  "releaseNotes": "# DMApp 3.0.492\n\n- 加快「手机投屏」设置页显示。点击后直接加载配置控件，快速切走时取消过期的页面加载。\n- 优化画中画重复布局和屏幕重连，避免旧画面销毁时误关新画面。\n- 减少车况消息的 JNI 往返、Binder 数据拷贝和桌面卡片的重复刷新。\n- 优化高负载时五向录像的画面合成和编码调度。保留现有清晰度、码率、五向布局和水印。"
 }
