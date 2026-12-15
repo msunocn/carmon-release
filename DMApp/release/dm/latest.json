@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301488,
-  "versionName": "3.0.488",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.488-301488/DMApp-3.0.488-301488.apk",
-  "sizeBytes": 130893241,
-  "md5": "06475ce6b103ea711084d96bd43ac0c9",
-  "sha256": "35f039cc044b17e7ec0c4a9300bb58b79ea7f85ffcd7ecd70bed1d79cf30dc68",
+  "versionCode": 301489,
+  "versionName": "3.0.489",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.489-301489/DMApp-3.0.489-301489.apk",
+  "sizeBytes": 130839993,
+  "md5": "6b78485da91baa667797ba16a0df5565",
+  "sha256": "0143c6da96160166cbc455e54b8c5d768a47bb9203ecc279b57a319c38f7e6e9",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.488\n\n- 修复五向行车录像中主摄与 360 画面错时到达时，主摄容易重复或跳过画面的问题。\n- 按实际画面到达时间记录播放间隔，减少回放时忽快忽慢的情况。一路摄像头变慢时，另一路仍可继续录制。\n- 保留原有清晰度、码率、五向布局和水印。"
+  "releaseNotes": "# DMApp 3.0.489\n\n- 将 360 环视、电子后视镜和画面校准合并到同一页面，跟随桌面日夜主题。点击任一画面可以放大，返回后恢复四格预览。\n- 修复行车记录仪使用环视摄像头时，预览可能无法显示的问题。复用已就绪的画面，保留原录制帧率设置。\n- 优化主摄与 360 画面的同步和录像时间戳，减少回放时的重复画面和间隔波动，保留原有清晰度与水印。\n- 移除在线歌词功能，保留本地音乐和播放控制。"
 }
