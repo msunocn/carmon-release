@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301496,
-  "versionName": "3.0.496",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.496-301496/DMApp-3.0.496-301496.apk",
-  "sizeBytes": 130844089,
-  "md5": "dbff39f2eeae30444c391b6d8425a359",
-  "sha256": "5314fd7d4dca384a5a65d3dbac9bd99f7137a19539f20631b54b2e01eb9d3105",
+  "versionCode": 301497,
+  "versionName": "3.0.497",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.497-301497/DMApp-3.0.497-301497.apk",
+  "sizeBytes": 130848185,
+  "md5": "04562e13adeae6c1b757bde1c61222c5",
+  "sha256": "cda1ac4a3ece2f48c096dfe6d4d18b6928b93c16121de1201225e3747cdb765d",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.496\n\n- 修复 360 环视、电子后视镜和画面校准界面被状态栏或导航栏遮挡的问题。放大画面也会随两栏调整。\n- 加快环视首页打开，退出时释放四路预览。左右后视镜调试复用正在预览的侧摄画面，收到副屏首帧后再提示已投放。\n- 修复部分车机不支持 DSP 时可能造成哨兵后台退出的问题。仍优先使用可用的 DSP，无法使用时尝试 GPU。\n- 自定义灵敏度支持 GPU 预处理，改善夜间慢速移动检测，复用内存小图以减少封盘后重复解码。保留原有录像清晰度与帧率设置。"
+  "releaseNotes": "# DMApp 3.0.497\n\n- 修复熄火哨兵录像未达到配额、U 盘可用空间却已不足时，循环覆盖没有及时启动的问题。\n- 直接录制会在安全余量之外为下一段预留空间。内部录像转存也会先按文件大小腾出空间，成功写入目标盘后才移除源文件。\n- 优先清理最早的可覆盖哨兵录像。跳过正在使用的文件，保留行车记录仪录像和其他文件。每次清理后复核实际空间，空间没有增加时停止继续删除。"
 }
