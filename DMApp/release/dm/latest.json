@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301493,
-  "versionName": "3.0.493",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.493-301493/DMApp-3.0.493-301493.apk",
+  "versionCode": 301494,
+  "versionName": "3.0.494",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.494-301494/DMApp-3.0.494-301494.apk",
   "sizeBytes": 130844089,
-  "md5": "1c5d1d70312dd9925efb028feb63f14a",
-  "sha256": "9d4be733b29f3144bf4118b90badcd80b247e85d3b548ef1db003613762c18b1",
+  "md5": "c175e2f36e929b36c818d4580c08afac",
+  "sha256": "6145c4f629478cd86a9e4b98a5ac231db3daf10b3f43b020e52a134f11ba83a9",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.493\n\n- 熄火哨兵的自定义灵敏度也能使用 GPU 缩图，保留当前灵敏度、录像清晰度和帧率设置。\n- 改善夜间缓慢经过、画面模糊时的运动检测。补充横向位移判断，过滤全局闪光和分散的背景变化。\n- 优先使用兼容设备的 DSP 进行目标识别。复用内存中的异动画面，减少重复解码和后台 CPU 开销。"
+  "releaseNotes": "# DMApp 3.0.494\n\n- 熄火哨兵的自定义灵敏度也能使用 GPU 缩图，保留当前灵敏度、录像清晰度和帧率设置。\n- 改善夜间缓慢经过、画面模糊时的运动检测。补充横向位移判断，过滤全局闪光和分散的背景变化。\n- 优先使用兼容设备的 DSP 进行目标识别。复用内存中的异动画面，减少重复解码和后台 CPU 开销。\n- 改善升级包上传中断后的恢复。自动核验已上传的文件，避免重复传输。"
 }
