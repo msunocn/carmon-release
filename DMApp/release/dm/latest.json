@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301494,
-  "versionName": "3.0.494",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.494-301494/DMApp-3.0.494-301494.apk",
+  "versionCode": 301495,
+  "versionName": "3.0.495",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.495-301495/DMApp-3.0.495-301495.apk",
   "sizeBytes": 130844089,
-  "md5": "c175e2f36e929b36c818d4580c08afac",
-  "sha256": "6145c4f629478cd86a9e4b98a5ac231db3daf10b3f43b020e52a134f11ba83a9",
+  "md5": "b096307d5adb2f29c4556fd975ec4808",
+  "sha256": "fab511692fe50277b42127e04df6e442b2924fc8c2faa3736353898889b71835",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.494\n\n- 熄火哨兵的自定义灵敏度也能使用 GPU 缩图，保留当前灵敏度、录像清晰度和帧率设置。\n- 改善夜间缓慢经过、画面模糊时的运动检测。补充横向位移判断，过滤全局闪光和分散的背景变化。\n- 优先使用兼容设备的 DSP 进行目标识别。复用内存中的异动画面，减少重复解码和后台 CPU 开销。\n- 改善升级包上传中断后的恢复。自动核验已上传的文件，避免重复传输。"
+  "releaseNotes": "# DMApp 3.0.495\n\n- 修复熄火哨兵在 GPU 短时繁忙后长期回退到 CPU 的问题。仅在分析线程短暂等待，并在事件间隙恢复硬件加速。\n- 支持自定义灵敏度下的 GPU 缩图，改善夜间和模糊画面下的慢速、横向运动检测。保留现有录像清晰度、帧率和灵敏度设置。\n- 兼容设备优先使用 DSP 复核目标，复用内存小图，减少重复解码。"
 }
