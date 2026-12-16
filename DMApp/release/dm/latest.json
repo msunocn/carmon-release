@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301492,
-  "versionName": "3.0.492",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.492-301492/DMApp-3.0.492-301492.apk",
+  "versionCode": 301493,
+  "versionName": "3.0.493",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.493-301493/DMApp-3.0.493-301493.apk",
   "sizeBytes": 130844089,
-  "md5": "e8d1d24980a5c9077f95e9e6d27ec516",
-  "sha256": "711ced6c5e4536759404f58ccad311a5a29783ad98030c2754312fd5445db95b",
+  "md5": "1c5d1d70312dd9925efb028feb63f14a",
+  "sha256": "9d4be733b29f3144bf4118b90badcd80b247e85d3b548ef1db003613762c18b1",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.492\n\n- 加快「手机投屏」设置页显示。点击后直接加载配置控件，快速切走时取消过期的页面加载。\n- 优化画中画重复布局和屏幕重连，避免旧画面销毁时误关新画面。\n- 减少车况消息的 JNI 往返、Binder 数据拷贝和桌面卡片的重复刷新。\n- 优化高负载时五向录像的画面合成和编码调度。保留现有清晰度、码率、五向布局和水印。"
+  "releaseNotes": "# DMApp 3.0.493\n\n- 熄火哨兵的自定义灵敏度也能使用 GPU 缩图，保留当前灵敏度、录像清晰度和帧率设置。\n- 改善夜间缓慢经过、画面模糊时的运动检测。补充横向位移判断，过滤全局闪光和分散的背景变化。\n- 优先使用兼容设备的 DSP 进行目标识别。复用内存中的异动画面，减少重复解码和后台 CPU 开销。"
 }
