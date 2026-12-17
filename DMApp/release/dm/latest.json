@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301497,
-  "versionName": "3.0.497",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.497-301497/DMApp-3.0.497-301497.apk",
+  "versionCode": 301498,
+  "versionName": "3.0.498",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.498-301498/DMApp-3.0.498-301498.apk",
   "sizeBytes": 130848185,
-  "md5": "04562e13adeae6c1b757bde1c61222c5",
-  "sha256": "cda1ac4a3ece2f48c096dfe6d4d18b6928b93c16121de1201225e3747cdb765d",
+  "md5": "a5b26ce30703209e4417b5de0f138e17",
+  "sha256": "f3ad09b94b88c28a7baaef95f68d291d15b48456fc850d1da6de1a2878c28e77",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.497\n\n- 修复熄火哨兵录像未达到配额、U 盘可用空间却已不足时，循环覆盖没有及时启动的问题。\n- 直接录制会在安全余量之外为下一段预留空间。内部录像转存也会先按文件大小腾出空间，成功写入目标盘后才移除源文件。\n- 优先清理最早的可覆盖哨兵录像。跳过正在使用的文件，保留行车记录仪录像和其他文件。每次清理后复核实际空间，空间没有增加时停止继续删除。"
+  "releaseNotes": "# DMApp 3.0.498\n\n- 修复熄火哨兵仅预留下一段录像文件时，内部存储中的历史录像仍可能无法转存的问题。\n- 车机空闲时分批转存，开始录制时优先保证新录像。转存中断保留源文件，待空闲后重试。\n- U 盘尽量保留 10 GiB 空间。按时间从早到晚分批清理可覆盖的哨兵录像，跳过使用中的文件。小容量 U 盘按实际容量调整，不改变 SD 卡和内部存储的空间策略。"
 }
