@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301499,
-  "versionName": "3.0.499",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.499-301499/DMApp-3.0.499-301499.apk",
-  "sizeBytes": 130839993,
-  "md5": "00afddf9d18fba13a2a6b909f462ee0e",
-  "sha256": "9e359a0753e20956e9353b6bcb9d9bb1eb8adc0cbbc2167410f05e198a813a27",
+  "versionCode": 301500,
+  "versionName": "3.0.500",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.500-301500/DMApp-3.0.500-301500.apk",
+  "sizeBytes": 130844089,
+  "md5": "0d4eec7d4dc881919e2901a5a58b18e8",
+  "sha256": "8f5a71734711fb0df655d1a76ffc6570a095f1893089ada89bd5979cd14f0663",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.499\n\n- 熄火哨兵自动减少四路运动检测的重复计算，降低夜间噪点、微弱移动及车辆经过时的 CPU 开销。\n- 优化 GPU 画面读回、亮度统计、暗光增强和颜色处理。沿用原有灵敏度、录像画质、帧率、触发前后录像时长及存储配置，无需重新设置。"
+  "releaseNotes": "# DMApp 3.0.500\n\n- 优化电子后视镜首次出图和左右切换。五向记录仪录制时，优先复用正在采集的 360 画面。没有可用录像流时，自动使用环视预览或独立侧摄。\n- 修复连续转向信号推迟开窗、换边时多等一次重试、退出副屏测试后原预览恢复不完整的问题。\n- 副屏收到当前方向的首帧后再显示。保留鱼眼校正、倒车和双闪避让，以及原有录像画质与帧率设置。"
 }
