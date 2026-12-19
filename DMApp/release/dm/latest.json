@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301500,
-  "versionName": "3.0.500",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.500-301500/DMApp-3.0.500-301500.apk",
-  "sizeBytes": 130844089,
-  "md5": "0d4eec7d4dc881919e2901a5a58b18e8",
-  "sha256": "8f5a71734711fb0df655d1a76ffc6570a095f1893089ada89bd5979cd14f0663",
+  "versionCode": 301501,
+  "versionName": "3.0.501",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.501-301501/DMApp-3.0.501-301501.apk",
+  "sizeBytes": 130893241,
+  "md5": "ec4fac1ff3c5ff2518f7f342d0aaced1",
+  "sha256": "a1dd721dd3be7f2585f5445d5bcaab7baf5f19c816f9b1de8f26f35cc511f36a",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.500\n\n- 优化电子后视镜首次出图和左右切换。五向记录仪录制时，优先复用正在采集的 360 画面。没有可用录像流时，自动使用环视预览或独立侧摄。\n- 修复连续转向信号推迟开窗、换边时多等一次重试、退出副屏测试后原预览恢复不完整的问题。\n- 副屏收到当前方向的首帧后再显示。保留鱼眼校正、倒车和双闪避让，以及原有录像画质与帧率设置。"
+  "releaseNotes": "# DMApp 3.0.501\n\n- 状态栏新增 GPU、CPU 和内存占用圆环。点击可切换三个分类，查看占用靠前的 5 个应用。系统不提供分应用 GPU 活跃时间时，改为显示图形缓存大小。\n- 在资源详情里查看点火和熄火期间的整车电量变化。统计取自车机提供的有效读数，充电和行驶都会影响结果。\n- 优化桌面车模加载、状态栏刷新和回放封面缓存，在内存紧张时主动释放缓存。关闭资源详情后停止刷新应用排行。\n- 优化 360 四画面、电子后视镜切换、哨兵预览和录像回放，减少重复绘制和 JNI 调用。保留原有录像清晰度和帧率设置。"
 }
