@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301502,
-  "versionName": "3.0.502",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.502-301502/DMApp-3.0.502-301502.apk",
-  "sizeBytes": 130893241,
-  "md5": "cc385ba90205052b1c7451c8fc82d27e",
-  "sha256": "0addfe6cc3aa362a3d535ed9d9d726d1c706aecd82fe1fdf19bd79e6e992ef3a",
+  "versionCode": 301503,
+  "versionName": "3.0.503",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.503-301503/DMApp-3.0.503-301503.apk",
+  "sizeBytes": 130897337,
+  "md5": "73ec28ae0276ce284cc9b6d1957771fd",
+  "sha256": "3762899060dcd40fe7eb4b3fc94daf327390fa86545522074179322dd9778db4",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.502\n\n- 状态栏只显示 CPU 和内存占用，移除 GPU 圆环、频率和排行，给其他图标留出更多空间。\n- 修正整机 CPU 占用统计。首次采样或后台重连时，等到有足够数据再显示百分比。\n- 内存占用按系统可用内存计算。点击状态栏查看应用排行时，优先按比例分摊共享内存，改用 RSS 时标明统计方式。\n- 保留点火、熄火电量变化统计，收起详情后停止刷新应用排行。"
+  "releaseNotes": "# DMApp 3.0.503\n\n- 检测到车辆点火后，DM 立即向支持副屏启动的高德地图发送一次后台启动广播，不打开主屏地图。\n- 同一轮点火收到重复信号或 DM 后台重连时，不重复发送。下次熄火再点火后重新触发。\n- 未安装高德、版本低于 26000171、已停用或已手动强停时跳过。原有仪表设置、画中画和高德独立启动流程保持不变。"
 }
