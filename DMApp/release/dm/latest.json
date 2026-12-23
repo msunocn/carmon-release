@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301503,
-  "versionName": "3.0.503",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.503-301503/DMApp-3.0.503-301503.apk",
-  "sizeBytes": 130897337,
-  "md5": "73ec28ae0276ce284cc9b6d1957771fd",
-  "sha256": "3762899060dcd40fe7eb4b3fc94daf327390fa86545522074179322dd9778db4",
+  "versionCode": 301504,
+  "versionName": "3.0.504",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.504-301504/DMApp-3.0.504-301504.apk",
+  "sizeBytes": 130913721,
+  "md5": "93584434537b695e1e27f05ba171da93",
+  "sha256": "25340282316c40e4bbc108fd59cb7384557c86f5918dbe3faf3120a134a06c63",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.503\n\n- 检测到车辆点火后，DM 立即向支持副屏启动的高德地图发送一次后台启动广播，不打开主屏地图。\n- 同一轮点火收到重复信号或 DM 后台重连时，不重复发送。下次熄火再点火后重新触发。\n- 未安装高德、版本低于 26000171、已停用或已手动强停时跳过。原有仪表设置、画中画和高德独立启动流程保持不变。"
+  "releaseNotes": "# DMApp 3.0.504\n\n- 熄火哨兵改进夜间、车灯干扰和局部遮挡下的移动目标识别。对短暂断开的行人轨迹和逐渐靠近的车辆补充复核，录像画质和预录时长保持不变。\n- 复用已采集的小图确认微弱移动，减少 GPU 读回和重复像素计算。证据不足时保留运动记录，不凭灯光判定有人或车辆。\n- 优化五向行车记录仪主摄与环视错峰到帧时的等待。状态栏 CPU 占用按近期负载平滑显示，点开仍可查看当前采样。"
 }
