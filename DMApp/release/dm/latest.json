@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301504,
-  "versionName": "3.0.504",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.504-301504/DMApp-3.0.504-301504.apk",
+  "versionCode": 301505,
+  "versionName": "3.0.505",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.505-301505/DMApp-3.0.505-301505.apk",
   "sizeBytes": 130913721,
-  "md5": "93584434537b695e1e27f05ba171da93",
-  "sha256": "25340282316c40e4bbc108fd59cb7384557c86f5918dbe3faf3120a134a06c63",
+  "md5": "ab9cede5e7b824ed27a91304e344af8d",
+  "sha256": "957be3a39af1a5c9b79d1c50a5dedb4eb44a49d2dc3f773b5a02c61c456ac738",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.504\n\n- 熄火哨兵改进夜间、车灯干扰和局部遮挡下的移动目标识别。对短暂断开的行人轨迹和逐渐靠近的车辆补充复核，录像画质和预录时长保持不变。\n- 复用已采集的小图确认微弱移动，减少 GPU 读回和重复像素计算。证据不足时保留运动记录，不凭灯光判定有人或车辆。\n- 优化五向行车记录仪主摄与环视错峰到帧时的等待。状态栏 CPU 占用按近期负载平滑显示，点开仍可查看当前采样。"
+  "releaseNotes": "# DMApp 3.0.505\n\n- 修复部分车机系统更新后熄火哨兵无法正常关闭背光的问题。直接使用车机提供的背光开关接口，保留点火恢复和其他应用亮屏保护。\n- 优化哨兵四路环视拼接，减少每帧绘制次数。保留原有录像清晰度、帧率、预录时长和识别灵敏度。\n- 网络验证通过后减少重复申请连接，保留原有断线重试和连接超时处理。"
 }
