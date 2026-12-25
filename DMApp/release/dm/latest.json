@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301505,
-  "versionName": "3.0.505",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.505-301505/DMApp-3.0.505-301505.apk",
+  "versionCode": 301506,
+  "versionName": "3.0.506",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.506-301506/DMApp-3.0.506-301506.apk",
   "sizeBytes": 130913721,
-  "md5": "ab9cede5e7b824ed27a91304e344af8d",
-  "sha256": "957be3a39af1a5c9b79d1c50a5dedb4eb44a49d2dc3f773b5a02c61c456ac738",
+  "md5": "228407cf9058ec6ea2181932690ff161",
+  "sha256": "24c49d2556318e6b3dd54d650a1f27466b2c67a39153cf0f21c77a1595d602c0",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.505\n\n- 修复部分车机系统更新后熄火哨兵无法正常关闭背光的问题。直接使用车机提供的背光开关接口，保留点火恢复和其他应用亮屏保护。\n- 优化哨兵四路环视拼接，减少每帧绘制次数。保留原有录像清晰度、帧率、预录时长和识别灵敏度。\n- 网络验证通过后减少重复申请连接，保留原有断线重试和连接超时处理。"
+  "releaseNotes": "# DMApp 3.0.506\n\n- 修复 3.0.505 熄火哨兵切换至备用画面读取方式后，视频仍在编码、运动检测却停止的问题。主录像和检测共用同一份画面缓冲区定义。\n- 保留背光关闭和点火恢复、蜂窝网络续租与四路拼接优化。录像分辨率、码率、预录时长及检测灵敏度不变。已安装 3.0.505 的车辆请更新到本版。"
 }
