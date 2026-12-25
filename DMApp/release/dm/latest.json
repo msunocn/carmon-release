@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301506,
-  "versionName": "3.0.506",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.506-301506/DMApp-3.0.506-301506.apk",
+  "versionCode": 301507,
+  "versionName": "3.0.507",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.507-301507/DMApp-3.0.507-301507.apk",
   "sizeBytes": 130913721,
-  "md5": "228407cf9058ec6ea2181932690ff161",
-  "sha256": "24c49d2556318e6b3dd54d650a1f27466b2c67a39153cf0f21c77a1595d602c0",
+  "md5": "967cd6b73102a78686cc710309a7b9d9",
+  "sha256": "5d26cad1469c8de280a9d8d1b7715dcbddea5be6a5d46416364af97b6febf920",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.506\n\n- 修复 3.0.505 熄火哨兵切换至备用画面读取方式后，视频仍在编码、运动检测却停止的问题。主录像和检测共用同一份画面缓冲区定义。\n- 保留背光关闭和点火恢复、蜂窝网络续租与四路拼接优化。录像分辨率、码率、预录时长及检测灵敏度不变。已安装 3.0.505 的车辆请更新到本版。"
+  "releaseNotes": "# DMApp 3.0.507\n\n- 修复后台在升级后首次采集环视诊断时可能退出的问题。诊断类由应用直接加载，读取异常时保留不可用状态，避免影响桌面重连和远程服务。\n- 包含 3.0.506 的哨兵备用检测修复，以及背光关闭、点火恢复和网络续租优化。已安装 3.0.505 或 3.0.506 的车辆请更新到本版。"
 }
