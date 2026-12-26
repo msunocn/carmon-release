@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301510,
-  "versionName": "3.0.510",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.510-301510/DMApp-3.0.510-301510.apk",
-  "sizeBytes": 130917817,
-  "md5": "cfcee874338c439e6381a3b758281645",
-  "sha256": "3f567c1e55026e79a8e27159b4b9843fdd346ec90d852273f9df0b1089a5c05d",
+  "versionCode": 301511,
+  "versionName": "3.0.511",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.511-301511/DMApp-3.0.511-301511.apk",
+  "sizeBytes": 130938297,
+  "md5": "b21caa781e6f26d10b980b814e15aaea",
+  "sha256": "cf62fa89e3219346ba9ed52094023de8d4f7139d561822748243533cae5e7644",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.510\n\n- 熄火哨兵通过 Android 原生纹理接口接收环视画面，减少每帧的跨语言调用和重复调度，保留原录像分辨率、码率、预录时长和检测灵敏度。\n- 空闲监控时合并重复的健康检查，保留首帧、录像写入、卡流恢复和电量保护。\n- 相机诊断保留原厂帧率接口的实际返回值，避免将返回值误读为设置失败。本版未改变原厂相机采集频率。"
+  "releaseNotes": "# DMApp 3.0.511\n\n- 熄火哨兵对尚未确认的异动优先复用内存中的压缩录像。确认、空间不足或正常中断时优先写盘，保留原有检测灵敏度、录像分辨率和码率。\n- 行车记录仪通过原生接口传递两路相机帧和编码时间，减少跨语言调用。硬编码输出与 MP4 写盘使用有上限的顺序队列，减少存储短时变慢对录制的影响。\n- 修复行车记录仪暂停后恢复时，首个关键帧请求可能过晚的问题。保留主摄与五向布局、预览、水印和原有清晰度档位。"
 }
