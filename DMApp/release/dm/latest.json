@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301509,
-  "versionName": "3.0.509",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.509-301509/DMApp-3.0.509-301509.apk",
+  "versionCode": 301510,
+  "versionName": "3.0.510",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.510-301510/DMApp-3.0.510-301510.apk",
   "sizeBytes": 130917817,
-  "md5": "4b9e0582cff24f7374baa97200e371b3",
-  "sha256": "313c443c768a8f9bdf247f63438f52801e2ba141d0ee9e56f4a655068c8536dd",
+  "md5": "cfcee874338c439e6381a3b758281645",
+  "sha256": "3f567c1e55026e79a8e27159b4b9843fdd346ec90d852273f9df0b1089a5c05d",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.509\n\n- 优化熄火哨兵录像选帧，减少环视画面到达时间不均匀造成的卡顿，保留原有分辨率、码率和运动检测灵敏度。\n- 缩短编码器缓冲区占用时间，减少静态画面下的重复计算，优化录像封盘和远程预览结束时的相机交接。\n- 增加环视收帧、编码提交、节流跳帧和检测采样统计，方便定位录像不流畅的原因。"
+  "releaseNotes": "# DMApp 3.0.510\n\n- 熄火哨兵通过 Android 原生纹理接口接收环视画面，减少每帧的跨语言调用和重复调度，保留原录像分辨率、码率、预录时长和检测灵敏度。\n- 空闲监控时合并重复的健康检查，保留首帧、录像写入、卡流恢复和电量保护。\n- 相机诊断保留原厂帧率接口的实际返回值，避免将返回值误读为设置失败。本版未改变原厂相机采集频率。"
 }
