@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301507,
-  "versionName": "3.0.507",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.507-301507/DMApp-3.0.507-301507.apk",
-  "sizeBytes": 130913721,
-  "md5": "967cd6b73102a78686cc710309a7b9d9",
-  "sha256": "5d26cad1469c8de280a9d8d1b7715dcbddea5be6a5d46416364af97b6febf920",
+  "versionCode": 301509,
+  "versionName": "3.0.509",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.509-301509/DMApp-3.0.509-301509.apk",
+  "sizeBytes": 130917817,
+  "md5": "4b9e0582cff24f7374baa97200e371b3",
+  "sha256": "313c443c768a8f9bdf247f63438f52801e2ba141d0ee9e56f4a655068c8536dd",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.507\n\n- 修复后台在升级后首次采集环视诊断时可能退出的问题。诊断类由应用直接加载，读取异常时保留不可用状态，避免影响桌面重连和远程服务。\n- 包含 3.0.506 的哨兵备用检测修复，以及背光关闭、点火恢复和网络续租优化。已安装 3.0.505 或 3.0.506 的车辆请更新到本版。"
+  "releaseNotes": "# DMApp 3.0.509\n\n- 优化熄火哨兵录像选帧，减少环视画面到达时间不均匀造成的卡顿，保留原有分辨率、码率和运动检测灵敏度。\n- 缩短编码器缓冲区占用时间，减少静态画面下的重复计算，优化录像封盘和远程预览结束时的相机交接。\n- 增加环视收帧、编码提交、节流跳帧和检测采样统计，方便定位录像不流畅的原因。"
 }
