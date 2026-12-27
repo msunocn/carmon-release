@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301511,
-  "versionName": "3.0.511",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.511-301511/DMApp-3.0.511-301511.apk",
+  "versionCode": 301512,
+  "versionName": "3.0.512",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.512-301512/DMApp-3.0.512-301512.apk",
   "sizeBytes": 130938297,
-  "md5": "b21caa781e6f26d10b980b814e15aaea",
-  "sha256": "cf62fa89e3219346ba9ed52094023de8d4f7139d561822748243533cae5e7644",
+  "md5": "595651d482b86a4ddf845f3f5c9ff74a",
+  "sha256": "311b65f60186b7d1fdb7100a2e739e57dec29c3345272417b4f62df22eabef53",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.511\n\n- 熄火哨兵对尚未确认的异动优先复用内存中的压缩录像。确认、空间不足或正常中断时优先写盘，保留原有检测灵敏度、录像分辨率和码率。\n- 行车记录仪通过原生接口传递两路相机帧和编码时间，减少跨语言调用。硬编码输出与 MP4 写盘使用有上限的顺序队列，减少存储短时变慢对录制的影响。\n- 修复行车记录仪暂停后恢复时，首个关键帧请求可能过晚的问题。保留主摄与五向布局、预览、水印和原有清晰度档位。"
+  "releaseNotes": "# DMApp 3.0.512\n\n- 熄火哨兵改进夜间和短暂遮挡时的弱运动识别。同一方向短时间内再次出现异动时，可先暂存录像，再按原有规则判断是否保留。\n- 已保存的异动录像如缺少目标识别结果，可在有效时段内补充识别。运动分析与目标识别复用同一帧，减少重复解码。没有有效标记时保留原画面。\n- 优化熄火期间的网络保活和录像调度，减少重复申请网络。保留原有录像清晰度、帧率设置和检测灵敏度。"
 }
