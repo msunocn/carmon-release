@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301513,
-  "versionName": "3.0.513",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.513-301513/DMApp-3.0.513-301513.apk",
-  "sizeBytes": 130946489,
-  "md5": "93882ff5f07a0bb792bdac68b8e3e636",
-  "sha256": "a079dfc7d2ad226fb474a60071d11a17d55dab44cc7356793d2b8d708fa91a62",
+  "versionCode": 301514,
+  "versionName": "3.0.514",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.514-301514/DMApp-3.0.514-301514.apk",
+  "sizeBytes": 130950585,
+  "md5": "c5d80a842799b6c0e53b254f9a497ce6",
+  "sha256": "9e04ed81f00d7c5fc3920e1769baac5f4c58e8090ce5903ec9c4dba809240adf",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.513\n\n- 支持在适配的 DiLink 仪表上显示汽水音乐的歌词、播放进度和专辑封面。DM 复用已有的通知使用权，无需新增权限。\n- 切歌、暂停或拖动进度时同步更新歌词。同一专辑内切歌会保留封面，停止播放后清空显示。\n- 直连功能需要配套的仪表版本 R4.5.4。仍在使用旧版仪表的车主，请在确认新版仪表可以正常显示歌词后再移除原接收应用。"
+  "releaseNotes": "# DMApp 3.0.514\n\n- 新增地图 910 与配套仪表的导航联动。点击全屏、小屏、简易或关闭时，DM 将本次选择发给已连接的仪表。最终显示由车机确认。\n- 快速连点时优先处理最新选择，断开后不补发旧操作。导航通道独立于音乐播放，不新增应用权限。\n- 需要兼容该协议的仪表版本。请先升级 DM，再安装配套仪表，保留迪友桌面的通知使用权并允许后台启动。"
 }
