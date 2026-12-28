@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301514,
-  "versionName": "3.0.514",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.514-301514/DMApp-3.0.514-301514.apk",
+  "versionCode": 301515,
+  "versionName": "3.0.515",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.515-301515/DMApp-3.0.515-301515.apk",
   "sizeBytes": 130950585,
-  "md5": "c5d80a842799b6c0e53b254f9a497ce6",
-  "sha256": "9e04ed81f00d7c5fc3920e1769baac5f4c58e8090ce5903ec9c4dba809240adf",
+  "md5": "a22cf866d151c73f3f40bef0149d02c3",
+  "sha256": "5de2e323d66e3ba49a3ca1b9b100ed7e904e0fa0408f9fbb39ae4d439ff4ff96",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.514\n\n- 新增地图 910 与配套仪表的导航联动。点击全屏、小屏、简易或关闭时，DM 将本次选择发给已连接的仪表。最终显示由车机确认。\n- 快速连点时优先处理最新选择，断开后不补发旧操作。导航通道独立于音乐播放，不新增应用权限。\n- 需要兼容该协议的仪表版本。请先升级 DM，再安装配套仪表，保留迪友桌面的通知使用权并允许后台启动。"
+  "releaseNotes": "# DMApp 3.0.515\n\n- 兼容部分车机重启后音乐服务已授权却未连接的情况。点火后、打开汽水音乐、开始播放和恢复播放时检查媒体会话。支持开机已播放、语音续播和自动续播。\n- 车机已授予音乐通知使用权时，DM 可直接通过已授权的媒体会话同步歌词、进度和封面。撤销授权后停止媒体同步，DM 不会自行打开权限。\n- 地图 910 的仪表导航通道改为随点火独立运行。没有音乐播放、未授予音乐通知使用权或音乐服务断开时，仍可向配套仪表转发全屏、小屏、简易、关闭四种选择。"
 }
