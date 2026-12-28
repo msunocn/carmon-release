@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301512,
-  "versionName": "3.0.512",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.512-301512/DMApp-3.0.512-301512.apk",
-  "sizeBytes": 130938297,
-  "md5": "595651d482b86a4ddf845f3f5c9ff74a",
-  "sha256": "311b65f60186b7d1fdb7100a2e739e57dec29c3345272417b4f62df22eabef53",
+  "versionCode": 301513,
+  "versionName": "3.0.513",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.513-301513/DMApp-3.0.513-301513.apk",
+  "sizeBytes": 130946489,
+  "md5": "93882ff5f07a0bb792bdac68b8e3e636",
+  "sha256": "a079dfc7d2ad226fb474a60071d11a17d55dab44cc7356793d2b8d708fa91a62",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.512\n\n- 熄火哨兵改进夜间和短暂遮挡时的弱运动识别。同一方向短时间内再次出现异动时，可先暂存录像，再按原有规则判断是否保留。\n- 已保存的异动录像如缺少目标识别结果，可在有效时段内补充识别。运动分析与目标识别复用同一帧，减少重复解码。没有有效标记时保留原画面。\n- 优化熄火期间的网络保活和录像调度，减少重复申请网络。保留原有录像清晰度、帧率设置和检测灵敏度。"
+  "releaseNotes": "# DMApp 3.0.513\n\n- 支持在适配的 DiLink 仪表上显示汽水音乐的歌词、播放进度和专辑封面。DM 复用已有的通知使用权，无需新增权限。\n- 切歌、暂停或拖动进度时同步更新歌词。同一专辑内切歌会保留封面，停止播放后清空显示。\n- 直连功能需要配套的仪表版本 R4.5.4。仍在使用旧版仪表的车主，请在确认新版仪表可以正常显示歌词后再移除原接收应用。"
 }
