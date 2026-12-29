@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301517,
-  "versionName": "3.0.517",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.517-301517/DMApp-3.0.517-301517.apk",
-  "sizeBytes": 130975161,
-  "md5": "9154d34b83737af7e8a01eef81a492f0",
-  "sha256": "21b41ac5786c4e9b0f52c0bec1d649deb72f62d4e29761380a2fa6fac659a84a",
+  "versionCode": 301518,
+  "versionName": "3.0.518",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.518-301518/DMApp-3.0.518-301518.apk",
+  "sizeBytes": 135579793,
+  "md5": "199585468fd2c41757c9efb20670d778",
+  "sha256": "7825433b59dfdba15aaf1ae990993c3087fab30235621260f0fbd345eafaffc0",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.517\n\n- 修复通用设置中点击「手机辅助感知 → 连接」可能导致桌面闪退的问题。\n- 修复单画中画主题下首次配对提示不出现、连接后道路画面无法显示的问题。关闭或切换页面时同步收起失效弹窗。\n- 继续配合手机端 DM 道路感知 0.1.4 使用。首次配对请停稳后核对两端数字。画面仅供参考。"
+  "releaseNotes": "# DMApp 3.0.518\n\n- 手机辅助感知沿用单画中画区域，更新车辆、行人和骑行者的 3D 模型。3D 渲染不可用时保留平面图形。\n- 保留跟车和环视切换，短时网络延迟时清除过期目标，减少原画中画反复切入。关闭感知或断开连接后恢复原画中画。手机端 0.1.8 支持离线自检。\n- 首次连接请在车辆停稳后核对两端数字。目标和距离为视觉估算，仅供体验，请勿用于驾驶或泊车决策。"
 }
