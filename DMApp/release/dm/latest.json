@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301518,
-  "versionName": "3.0.518",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.518-301518/DMApp-3.0.518-301518.apk",
-  "sizeBytes": 135579793,
-  "md5": "199585468fd2c41757c9efb20670d778",
-  "sha256": "7825433b59dfdba15aaf1ae990993c3087fab30235621260f0fbd345eafaffc0",
+  "versionCode": 301519,
+  "versionName": "3.0.519",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.519-301519/DMApp-3.0.519-301519.apk",
+  "sizeBytes": 135583889,
+  "md5": "dc50aa4bb2450e61c87ad84c5c407c0b",
+  "sha256": "a56a41f8687b1d7c74ef3ebb933b94d951b29fe8c55b3268644ac4c9e8bf2911",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.518\n\n- 手机辅助感知沿用单画中画区域，更新车辆、行人和骑行者的 3D 模型。3D 渲染不可用时保留平面图形。\n- 保留跟车和环视切换，短时网络延迟时清除过期目标，减少原画中画反复切入。关闭感知或断开连接后恢复原画中画。手机端 0.1.8 支持离线自检。\n- 首次连接请在车辆停稳后核对两端数字。目标和距离为视觉估算，仅供体验，请勿用于驾驶或泊车决策。"
+  "releaseNotes": "# DMApp 3.0.519\n\n- 手机道路感知支持五向高清预览。配合手机端 0.1.12，主摄可达 1280×720，前后左右环视每路可达 960×720，保留 4:3 视野。两端按硬件能力协商，旧版仍可连接。\n- 预览独立编码，网络拥堵时清理积压并从关键帧恢复。保留行车记录仪的录像设置和原有画质。\n- 请在停车时完成首次配对。视觉感知仅供体验，夜间、遮挡和移动两轮车仍可能漏检或误识别，请勿据此驾驶或泊车。"
 }
