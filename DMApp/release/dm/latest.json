@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301524,
-  "versionName": "3.0.524",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.524-301524/DMApp-3.0.524-301524.apk",
+  "versionCode": 301525,
+  "versionName": "3.0.525",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.525-301525/DMApp-3.0.525-301525.apk",
   "sizeBytes": 135620753,
-  "md5": "b62f170ca58609b592abf94cbd26a45a",
-  "sha256": "dc19d17a46b24e6ac8d7e1bb2b05b665b9498fdb5b6b6d874ca92fdecb974e44",
+  "md5": "3021c3641c160fe051c906ec5b72cfb1",
+  "sha256": "74c349d48ea2654f412fca552abda5d7a1d61b6139c10b696b8fa4e936e7b099",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.524\n\n- 改善手机开启热点时道路感知配对成功后媒体连接超时的问题。配套手机端支持新协议时，可直接复用已配对的加密连接传输主摄画面和回传结果。\n- 普通局域网优先使用 WebRTC。两端均支持新协议时，媒体描述交换后任一端未能及时就绪，可自动改用加密直传。保留原有配对校验、USB 和 5 GHz 直连。\n- 使用旧版手机端时仍走原连接流程。更新车机不会自动更新手机应用，也不会改变行车记录仪的画质或录制设置。"
+  "releaseNotes": "# DMApp 3.0.525\n\n- 行车记录仪和熄火哨兵正在录制时，远程实时查看优先复用已有环视画面，减少重复采集。切换录制来源时会释放原会话的查看缓冲。\n- 优化五向录像的画面调度和车况水印更新。录像连续超期时，已保存录像的后台分析会短暂让出处理时间。\n- 继续将主摄和四路环视合成一个视频。保留当前清晰度、目标帧率和哨兵识别灵敏度。"
 }
