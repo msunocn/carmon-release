@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301526,
-  "versionName": "3.0.526",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.526-301526/DMApp-3.0.526-301526.apk",
+  "versionCode": 301527,
+  "versionName": "3.0.527",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.527-301527/DMApp-3.0.527-301527.apk",
   "sizeBytes": 137390505,
-  "md5": "f2864ca3473e472121db05f8ea75db5b",
-  "sha256": "d0dff64c5e01e9105f773bdfb25c8ab2a528be80d0da84f842c1ba5e2e17083a",
+  "md5": "c8bf64273970b3f7fb6d292db79803f4",
+  "sha256": "8885ee6daabed75af1360e3873dd6772e69cde8f04da8c9dfeae47c642ac98aa",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.526\n\n- 单画中画新增车机本地道路感知，使用主摄识别前方、左前和右前车辆。支持的车机优先使用 DSP，手机模式仍可手动选择。识别结果仅供参考。\n- 优化五向录像水印更新和感知启动顺序。录像繁忙时优先保证录制，保留现有清晰度与帧率设置。\n- 加速熄火哨兵录像的硬解抽帧和颜色转换。无法确认色彩格式时自动使用系统取帧，保持现有识别灵敏度。"
+  "releaseNotes": "# DMApp 3.0.527\n\n- 熄火哨兵将四路环视画面合并绘制，保留各方向原有取样方式，优化暗光下的慢速异动检测。\n- 连续触发时短时复用硬件识别模型，减少重复加载和封盘后的等待。每段录像独立判断，空闲后自动释放模型。\n- 保持原有录像清晰度、帧率、识别灵敏度和保存规则。"
 }
