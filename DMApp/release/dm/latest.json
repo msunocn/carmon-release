@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301525,
-  "versionName": "3.0.525",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.525-301525/DMApp-3.0.525-301525.apk",
-  "sizeBytes": 135620753,
-  "md5": "3021c3641c160fe051c906ec5b72cfb1",
-  "sha256": "74c349d48ea2654f412fca552abda5d7a1d61b6139c10b696b8fa4e936e7b099",
+  "versionCode": 301526,
+  "versionName": "3.0.526",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.526-301526/DMApp-3.0.526-301526.apk",
+  "sizeBytes": 137390505,
+  "md5": "f2864ca3473e472121db05f8ea75db5b",
+  "sha256": "d0dff64c5e01e9105f773bdfb25c8ab2a528be80d0da84f842c1ba5e2e17083a",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.525\n\n- 行车记录仪和熄火哨兵正在录制时，远程实时查看优先复用已有环视画面，减少重复采集。切换录制来源时会释放原会话的查看缓冲。\n- 优化五向录像的画面调度和车况水印更新。录像连续超期时，已保存录像的后台分析会短暂让出处理时间。\n- 继续将主摄和四路环视合成一个视频。保留当前清晰度、目标帧率和哨兵识别灵敏度。"
+  "releaseNotes": "# DMApp 3.0.526\n\n- 单画中画新增车机本地道路感知，使用主摄识别前方、左前和右前车辆。支持的车机优先使用 DSP，手机模式仍可手动选择。识别结果仅供参考。\n- 优化五向录像水印更新和感知启动顺序。录像繁忙时优先保证录制，保留现有清晰度与帧率设置。\n- 加速熄火哨兵录像的硬解抽帧和颜色转换。无法确认色彩格式时自动使用系统取帧，保持现有识别灵敏度。"
 }
