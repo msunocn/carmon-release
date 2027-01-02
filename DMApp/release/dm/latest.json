@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301528,
-  "versionName": "3.0.528",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.528-301528/DMApp-3.0.528-301528.apk",
-  "sizeBytes": 137394601,
-  "md5": "4f9a9b34a26c6ac09b26e760fe384bf7",
-  "sha256": "324d6893bbc1d42a974bca033f6ff201ec247889c95cfabb0e0ae357b3bbe1e9",
+  "versionCode": 301529,
+  "versionName": "3.0.529",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.529-301529/DMApp-3.0.529-301529.apk",
+  "sizeBytes": 137390505,
+  "md5": "df6647b12da89ad7f50cb1e7a3abbd45",
+  "sha256": "98045212c95c49a62cbf75f2938a09bcb8a7ed6e760c48e3b131fefe83311bb6",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.528\n\n- 为已授权并启用优化的骁龙 665 车机增加环视调度优化，五向行车录像和熄火哨兵优先让原厂 C2D 线程在小核组运行。\n- 倒车、环视接管、录像结束、画面持续变慢或连接中断时释放限制。没有对应权限的车机继续使用系统默认调度。\n- 保持原有录像分辨率、码率、帧率和哨兵识别参数。"
+  "releaseNotes": "# DMApp 3.0.529\n\n- 行车记录仪和熄火哨兵在单次画面处理期间复用停止标志的引用，减少重复的 JNI 调用。停止和释放时仍读取最新状态。\n- DM 不再申请管理权限或修改相机线程的 CPU 调度，恢复原有档位回调路径。\n- 保持录像清晰度、码率、目标帧率和哨兵识别灵敏度。"
 }
