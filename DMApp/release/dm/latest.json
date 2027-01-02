@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301531,
-  "versionName": "3.0.531",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.531-301531/DMApp-3.0.531-301531.apk",
+  "versionCode": 301532,
+  "versionName": "3.0.532",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.532-301532/DMApp-3.0.532-301532.apk",
   "sizeBytes": 137345449,
-  "md5": "2efc08316bca8bbe78255388f8721b3b",
-  "sha256": "c63a215422996577316b59ac4c617ebb28142ddcca85daee6114971b83f8816f",
+  "md5": "8b312e3db009d1fe1697a26c2d9a6623",
+  "sha256": "2121d62bc51d10178db1bc009d8c415d1c250e951b55a4f28deaeea746106de3",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.531\n\n- 优化五向行车记录仪的主摄与环视选帧。两路画面到达时间不一致时，减少新画面在合成前被覆盖的情况，保留现有录像清晰度、帧率设置和水印。\n- 手动发起车控授权时，先等待在录的行车视频保存完成。若后台仍在线但未确认保存，保留原后台并提示稍后重试。"
+  "releaseNotes": "# DMApp 3.0.532\n\n- 优化熄火哨兵对充电指示灯和固定反光反复闪烁的判断，减少同一处灯光持续触发录像、反复续录和写盘。\n- 分镜头判断亮度变化。灯光附近出现新的运动轮廓、遮挡或其他区域有异动时，保留原有运动检测。录像画质、灵敏度设置和事件前后缓冲时长保持不变。"
 }
