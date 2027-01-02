@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301530,
-  "versionName": "3.0.530",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.530-301530/DMApp-3.0.530-301530.apk",
+  "versionCode": 301531,
+  "versionName": "3.0.531",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.531-301531/DMApp-3.0.531-301531.apk",
   "sizeBytes": 137345449,
-  "md5": "fcb280c2b8967472f274d9feea82cdd1",
-  "sha256": "99325ffe5dc20ff34146e57ff21285be89f67f4140b575c9b9c217b8036e743d",
+  "md5": "2efc08316bca8bbe78255388f8721b3b",
+  "sha256": "c63a215422996577316b59ac4c617ebb28142ddcca85daee6114971b83f8816f",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.530\n\n- 单画中画主题的「通用设置 → 道路感知」只保留一个开关。点火后由车机使用主摄实时识别左前、正前和右前车辆，结果仅供参考。\n- 移除道路感知的手机配对、视频外发和结果回传。升级沿用开关和视角，原先选择手机的用户也会直接使用车机识别。\n- 保留手机投屏、画中画和五向录像。录像负载过高时，道路感知会让出预览。"
+  "releaseNotes": "# DMApp 3.0.531\n\n- 优化五向行车记录仪的主摄与环视选帧。两路画面到达时间不一致时，减少新画面在合成前被覆盖的情况，保留现有录像清晰度、帧率设置和水印。\n- 手动发起车控授权时，先等待在录的行车视频保存完成。若后台仍在线但未确认保存，保留原后台并提示稍后重试。"
 }
