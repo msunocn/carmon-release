@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301527,
-  "versionName": "3.0.527",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.527-301527/DMApp-3.0.527-301527.apk",
-  "sizeBytes": 137390505,
-  "md5": "c8bf64273970b3f7fb6d292db79803f4",
-  "sha256": "8885ee6daabed75af1360e3873dd6772e69cde8f04da8c9dfeae47c642ac98aa",
+  "versionCode": 301528,
+  "versionName": "3.0.528",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.528-301528/DMApp-3.0.528-301528.apk",
+  "sizeBytes": 137394601,
+  "md5": "4f9a9b34a26c6ac09b26e760fe384bf7",
+  "sha256": "324d6893bbc1d42a974bca033f6ff201ec247889c95cfabb0e0ae357b3bbe1e9",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.527\n\n- 熄火哨兵将四路环视画面合并绘制，保留各方向原有取样方式，优化暗光下的慢速异动检测。\n- 连续触发时短时复用硬件识别模型，减少重复加载和封盘后的等待。每段录像独立判断，空闲后自动释放模型。\n- 保持原有录像清晰度、帧率、识别灵敏度和保存规则。"
+  "releaseNotes": "# DMApp 3.0.528\n\n- 为已授权并启用优化的骁龙 665 车机增加环视调度优化，五向行车录像和熄火哨兵优先让原厂 C2D 线程在小核组运行。\n- 倒车、环视接管、录像结束、画面持续变慢或连接中断时释放限制。没有对应权限的车机继续使用系统默认调度。\n- 保持原有录像分辨率、码率、帧率和哨兵识别参数。"
 }
