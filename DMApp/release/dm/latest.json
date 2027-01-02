@@ -1,11 +1,11 @@
 {
   "appId": "dm",
-  "versionCode": 301529,
-  "versionName": "3.0.529",
-  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.529-301529/DMApp-3.0.529-301529.apk",
-  "sizeBytes": 137390505,
-  "md5": "df6647b12da89ad7f50cb1e7a3abbd45",
-  "sha256": "98045212c95c49a62cbf75f2938a09bcb8a7ed6e760c48e3b131fefe83311bb6",
+  "versionCode": 301530,
+  "versionName": "3.0.530",
+  "apkUrl": "https://github.com/msunocn/carmon-release/releases/download/dm-v3.0.530-301530/DMApp-3.0.530-301530.apk",
+  "sizeBytes": 137345449,
+  "md5": "fcb280c2b8967472f274d9feea82cdd1",
+  "sha256": "99325ffe5dc20ff34146e57ff21285be89f67f4140b575c9b9c217b8036e743d",
   "force": false,
-  "releaseNotes": "# DMApp 3.0.529\n\n- 行车记录仪和熄火哨兵在单次画面处理期间复用停止标志的引用，减少重复的 JNI 调用。停止和释放时仍读取最新状态。\n- DM 不再申请管理权限或修改相机线程的 CPU 调度，恢复原有档位回调路径。\n- 保持录像清晰度、码率、目标帧率和哨兵识别灵敏度。"
+  "releaseNotes": "# DMApp 3.0.530\n\n- 单画中画主题的「通用设置 → 道路感知」只保留一个开关。点火后由车机使用主摄实时识别左前、正前和右前车辆，结果仅供参考。\n- 移除道路感知的手机配对、视频外发和结果回传。升级沿用开关和视角，原先选择手机的用户也会直接使用车机识别。\n- 保留手机投屏、画中画和五向录像。录像负载过高时，道路感知会让出预览。"
 }
